@@ -226,5 +226,3 @@ tc_pep20.ko
 tc_battery.ko
 mediatek-drm-gateic.ko
 tran_drm_panel_i2c.ko
-tran_display.ko
-panel-alpha-jdi-nt36672e-cphy-vdo.ko
