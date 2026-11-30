@@ -8,7 +8,6 @@ aee_aed.ko
 aee_hangdet.ko
 monitor_hang.ko
 mtk_printk_ctrl.ko
-log_store.ko
 nvmem_mtk-devinfo.ko
 mtk_wdt.ko
 timer-mediatek.ko
